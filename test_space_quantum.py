@@ -48,3 +48,34 @@ def test_adjacency_degrees():
 def test_carrier_layouts_dose_matched():
     for layout in ("scattered", "clustered", "junction"):
         assert carrier_mask(layout).sum() == 4
+
+
+def _mean_cryst(base=500, nseeds=48, **kw):
+    return float(np.mean([simulate(seed=base + i, **kw)["cryst"]
+                          for i in range(nseeds)]))
+
+
+def test_scale_plateau_and_dilution():
+    # Fixed carrier fraction: n=96 stays near n=24; fixed k=4 dilutes away.
+    assert abs(_mean_cryst(n=96) - _mean_cryst()) <= 0.10
+    assert _mean_cryst(n=96, f=4 / 96) < _mean_cryst() - 0.20
+
+
+def test_dose_threshold_jump():
+    rs = [simulate(seed=600 + i, f=0.25) for i in range(48)]
+    assert np.mean([r["event"] for r in rs]) >= 0.90
+    assert _mean_cryst(base=600, f=0.08) < 0.25
+
+
+def test_phase_subadditive():
+    base = _mean_cryst(base=7300000, nseeds=96)
+    drop = lambda **kw: base - _mean_cryst(base=7300000, nseeds=96, **kw)
+    assert drop(sigma=0.30, delay=8) < drop(sigma=0.30) + drop(delay=8) - 0.02
+
+
+def test_failure_resilience_and_timing():
+    assert _mean_cryst(base=800, failed=tuple(range(6)), fail_step=5) > \
+        _mean_cryst(base=800, topology="star", failed=(0,), fail_step=5) + 0.15
+    # Disclosure: failed nodes keep pins/carriers, only links are cut.
+    assert _mean_cryst(base=800, failed=(0, 6, 12, 18), fail_step=0) > \
+        _mean_cryst(base=800, failed=(0, 6, 12, 18), fail_step=29) + 0.05

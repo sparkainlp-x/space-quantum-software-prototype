@@ -1,0 +1,67 @@
+# Results v0.3.0 — classical toy, no quantum claim
+
+## primary: 11/14
+- n12: cryst 0.418 event 0.302 order 0.700 carriers 2
+- n24: cryst 0.480 event 0.479 order 0.592 carriers 4
+- n48: cryst 0.480 event 0.396 order 0.346 carriers 8
+- n96: cryst 0.491 event 0.271 order 0.241 carriers 16
+- n192: cryst 0.541 event 0.417 order 0.220 carriers 33
+- k4_n48: cryst 0.129 event 0.000 order 0.718 carriers 4
+- k4_n96: cryst 0.046 event 0.000 order 0.887 carriers 4
+- f0: cryst 0.000 event 0.000 order 0.989 carriers 0
+- f08: cryst 0.112 event 0.021 order 0.762 carriers 2
+- f12: cryst 0.271 event 0.104 order 0.530 carriers 3
+- f25: cryst 1.000 event 1.000 order 0.983 carriers 6
+- f33: cryst 0.951 event 0.927 order 0.935 carriers 8
+- f50: cryst 1.000 event 1.000 order 0.991 carriers 12
+- sig30: cryst 0.339 event 0.156 order 0.723 carriers 4
+- delay8: cryst 0.320 event 0.146 order 0.325 carriers 4
+- sig30_delay8: cryst 0.220 event 0.000 order 0.304 carriers 4
+- sig60_delay12: cryst 0.132 event 0.000 order 0.268 carriers 4
+- global0: cryst 0.306 event 0.167 order 0.693 carriers 4
+- global8: cryst 0.210 event 0.052 order 0.643 carriers 4
+- mesh_k6: cryst 0.399 event 0.281 order 0.477 carriers 4
+- mesh_k12: cryst 0.335 event 0.396 order 0.398 carriers 4
+- star_k1: cryst 0.167 event 0.135 order 0.364 carriers 4
+- isolated: cryst 0.167 event 0.000 order 0.364 carriers 4
+- fail_early: cryst 0.752 event 0.844 order 0.618 carriers 4
+- fail_mid: cryst 0.589 event 0.531 order 0.461 carriers 4
+- fail_late: cryst 0.418 event 0.479 order 0.528 carriers 4
+- line: cryst 0.411 event 0.240 order 0.264 carriers 4
+- ring: cryst 0.366 event 0.208 order 0.308 carriers 4
+- _observer_diff: 0.0
+- _chsh: {'S': -2.0, 'E_pi_4': -0.503, 'm': 8000}
+- FAILs kept: ['S5', 'S6', 'S12']
+
+## robustness: 10/14
+- n12: cryst 0.436 event 0.323 order 0.708 carriers 2
+- n24: cryst 0.520 event 0.531 order 0.598 carriers 4
+- n48: cryst 0.498 event 0.417 order 0.400 carriers 8
+- n96: cryst 0.494 event 0.354 order 0.259 carriers 16
+- n192: cryst 0.566 event 0.542 order 0.247 carriers 33
+- k4_n48: cryst 0.146 event 0.031 order 0.719 carriers 4
+- k4_n96: cryst 0.051 event 0.000 order 0.878 carriers 4
+- f0: cryst 0.010 event 0.010 order 0.988 carriers 0
+- f08: cryst 0.145 event 0.031 order 0.745 carriers 2
+- f12: cryst 0.289 event 0.125 order 0.524 carriers 3
+- f25: cryst 1.000 event 1.000 order 0.985 carriers 6
+- f33: cryst 0.951 event 0.927 order 0.936 carriers 8
+- f50: cryst 1.000 event 1.000 order 0.992 carriers 12
+- sig30: cryst 0.320 event 0.250 order 0.761 carriers 4
+- delay8: cryst 0.343 event 0.219 order 0.350 carriers 4
+- sig30_delay8: cryst 0.204 event 0.000 order 0.311 carriers 4
+- sig60_delay12: cryst 0.137 event 0.000 order 0.247 carriers 4
+- global0: cryst 0.358 event 0.229 order 0.715 carriers 4
+- global8: cryst 0.271 event 0.125 order 0.672 carriers 4
+- mesh_k6: cryst 0.411 event 0.281 order 0.452 carriers 4
+- mesh_k12: cryst 0.339 event 0.396 order 0.390 carriers 4
+- star_k1: cryst 0.167 event 0.219 order 0.363 carriers 4
+- isolated: cryst 0.167 event 0.000 order 0.363 carriers 4
+- fail_early: cryst 0.738 event 0.812 order 0.598 carriers 4
+- fail_mid: cryst 0.617 event 0.583 order 0.488 carriers 4
+- fail_late: cryst 0.450 event 0.521 order 0.541 carriers 4
+- line: cryst 0.399 event 0.219 order 0.262 carriers 4
+- ring: cryst 0.349 event 0.208 order 0.330 carriers 4
+- _observer_diff: 0.0
+- _chsh: {'S': -2.0, 'E_pi_4': -0.495, 'm': 8000}
+- FAILs kept: ['S2', 'S5', 'S6', 'S12']
